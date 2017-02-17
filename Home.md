@@ -1,12 +1,11 @@
+***
+![Diseño de funcionamiento 1](https://github.com/JanAlvaro/DoggyPoppy/blob/master/poppy.png)
+***
 ## **UNIVERSIDAD NACIONAL DE COLOMBIA**
 
 **DEPARTAMENTO DE INGENIERÍA ELÉCTRICA Y ELECTRÓNICA**
 
 **SISTEMAS EMBEBIDOS**
-
-**DOGGY POPPY**
-[[https://github.com/JanAlvaro/DoggyPoppy/blob/master/img/poppy.png]]
- 
 
 ***
 **EQUIPO**
