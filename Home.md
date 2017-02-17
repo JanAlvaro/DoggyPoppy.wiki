@@ -23,6 +23,8 @@ Cuenta con luces LED de colores, que permitirá tener visibilidad del perro en e
 
 Doggy-Poppy tambien está orientado a pequeñas, medianas y grandes guarderías de caninos, dado que permite a los administradores tener un mayor control de la posición todos los perros en un sitio designado, por ejemplo, _el área de recreación_. Es posible monitorear donde está cada perro, y en caso de alguno se escape o salga del área, Doggy-Poppy avisará inmediatamente a los dueños de las instalaciones. 
 
+![Diseño de funcionamiento 1](https://github.com/JanAlvaro/DoggyPoppy/blob/master/doggy_collar.png)
+![Diseño de funcionamiento 1](https://github.com/JanAlvaro/DoggyPoppy/blob/master/pechera1.jpg)
 
 
 
