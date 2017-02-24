@@ -21,13 +21,15 @@
 Doggy-Poppy es una herramienta creada para las mascotas caninas, que le permitirá al amo siempre tener el conocimiento de la ubicación de su perro. Es un cómodo **chaleco** o **collar** que envía constantes señales a una aplicación para el continuo monitoreo. 
 Cuenta con luces LED de colores, que permitirá tener visibilidad del perro en esas oscuras noches mientras juegan en el parque. 
 
-Doggy-Poppy tambien está orientado a pequeñas, medianas y grandes guarderías de caninos, dado que permite a los administradores tener un mayor control de la posición todos los perros en un sitio designado, por ejemplo, _el área de recreación_. Es posible monitorear donde está cada perro, y en caso de alguno se escape o salga del área, Doggy-Poppy avisará inmediatamente a los dueños de las instalaciones. 
+Doggy-Poppy tambien está orientado a pequeñas, medianas y grandes guarderías de caninos, dado que permite a los administradores tener un mayor control de la posición de todos los perros en un sitio designado, por ejemplo, _el área de recreación_. Es posible monitorear donde está cada perro, y en caso de que alguno se escape o salga del área, Doggy-Poppy avisará inmediatamente a los dueños de las instalaciones. 
 
 
 
 
 
 | <img src="https://github.com/JanAlvaro/DoggyPoppy/blob/master/doggy_collar.png" width="300">       | <img src="https://github.com/JanAlvaro/DoggyPoppy/blob/master/pechera1.jpg" width="300">        |
-| ------------- |-------------|
+| <img src="https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/16933461_10155016114714344_1222586928_n.png?oh=962852055e22f6ac2705e7e254be0744&oe=58B221A0">    |-------------|
+
+
 
 
