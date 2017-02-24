@@ -32,8 +32,12 @@ Doggy-Poppy tambien está orientado a pequeñas, medianas y grandes guarderías 
 | <img src="https://scontent.fbog2-1.fna.fbcdn.net/v/t34.0-12/16933461_10155016114714344_1222586928_n.png?oh=962852055e22f6ac2705e7e254be0744&oe=58B221A0"   width="300">| <img src="https://c1.iggcdn.com/indiegogo-media-prod-cld/image/upload/c_limit,w_620/v1442331771/f9vt6xwobbjf4oebgtar.png" width="300"> |
 
 
-###Caractarísticas Generales
+###Especificaciones Técnicas 
 
-
-
-
+* GPS 
+* Geofencing
+* LED RGB
+* Conectividad Bluetooth
+* Aplicación Movil
+* Alertas por Correo Electrónico
+* Red Social Canina
