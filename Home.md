@@ -16,7 +16,7 @@
 
 ***
 
-# GENERALIDADES DE DOGGY-POPPY
+## DOGGY-POPPY
 
 Doggy-Poppy es una herramienta creada para las mascotas caninas, que le permitirá al amo siempre tener el conocimiento de la ubicación de su perro. Es un cómodo **chaleco** o **collar** que envía constantes señales a una aplicación para el continuo monitoreo. 
 Cuenta con luces LED de colores, que permitirá tener visibilidad del perro en esas oscuras noches mientras juegan en el parque. 
