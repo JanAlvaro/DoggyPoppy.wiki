@@ -36,4 +36,4 @@ Doggy-Poppy tambien está orientado a pequeñas, medianas y grandes guarderías 
 
 * GPS 
 * Aplicación en Página Web
-* Bateria 5V
+* PowerBank
